@@ -1,0 +1,16 @@
+.DS_Store
+.env
+.env.*
+!.env.example
+*.pem
+*.p12
+*.key
+*.mobileprovision
+node_modules/
+.local/
+*.sqlite*
+*.db
+*.log
+DerivedData/
+*.xcuserstate
+xcuserdata/
