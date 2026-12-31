@@ -187,6 +187,3 @@ That's the approach I want to take with Yapp.
 I'm also going to use this development log to document what I've attempted, what I've learnt, what I've found difficult and what I still don't understand.
 
 Hopefully, as the project develops, I'll be able to look back at these entries and see how my understanding of software development has changed alongside the software itself.
-
-
-[def]: ../DEVLOG.md
