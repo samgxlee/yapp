@@ -2,7 +2,7 @@
 
 # Starting again
 
-23 December 2026
+## 23 December 2026 ##
 
 Over the last few months, I've been using Codex to experiment with different ideas and explore what I could build without knowing how to write software.
 
