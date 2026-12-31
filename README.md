@@ -6,8 +6,4 @@ So far, I've used Codex to test and experiment with multiple ideas. I found that
 
 For now, this is just something I'm building for myself, and this repo will act as a development log as well, so that I can keep better track of what I'm learning along the way.
 
-## Development log
-
-This is where I'm documenting what I do, what I learn, what I find difficult and what I still need to understand.
-
 [Read my development log](DEVLOG.md)
