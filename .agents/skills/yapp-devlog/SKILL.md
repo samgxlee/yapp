@@ -10,5 +10,7 @@ description: Write a development log entry for Yapp.
 - Focus on what has changed since previous entries.
 - Preserve my voice, honesty and established formatting.
 - Never invent experiences, thoughts or reflections.
-- Present the draft for my review.
-- Only save the entry and update the index when instructed.
+- Create an entry, save it as a Markdown file in the devlog directory using the established naming and formatting conventions.
+- Update devlog/DEVLOG.md, preserving chronological order and creating a new year section when necessary.
+- Verify all relative links.
+- Never overwrite an existing entry, stage, commit or push changes without my explicit instruction.

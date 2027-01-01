@@ -1,7 +1,7 @@
 interface:
   display_name: "Yapp Devlog"
   short_description: "Document my development and learning journey"
-  default_prompt: "Use $yapp-devlog to draft my next development log entry."
+  default_prompt: "Use $yapp-devlog to draft a devlog entry."
 
 policy:
   allow_implicit_invocation: false
