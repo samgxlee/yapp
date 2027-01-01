@@ -12,4 +12,4 @@ A record of what I'm doing, what I'm learning, what I'm finding difficult and wh
 
 | Date | Entry |
 |---|---|
-| 1 January | [Learning to work with Codex](2027-01-01-learning-to-work-with-codex.md) |
+| 1 January | [Working things out](2027-01-01-working-things-out.md) |
