@@ -1,4 +1,4 @@
-[← Development log](../DEVLOG.md)
+[← Development log](DEVLOG.md)
 
 # Starting again
 

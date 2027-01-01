@@ -6,4 +6,4 @@ So far, I’ve used Codex to experiment with a range of ideas. I found that whil
 
 For now, this is just something I’m building for myself. I’ll also use this repo to keep a development log so I can better track what I’m learning along the way.
 
-[Read my development log](DEVLOG.md)
+[Read my development log](devlog/DEVLOG.md)

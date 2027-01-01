@@ -6,4 +6,4 @@ A record of what I'm doing, what I'm learning, what I'm finding difficult and wh
 
 | Date | Entry |
 |---|---|
-| 23 December | [Starting again](devlog/2026-12-23-starting-again.md) |
+| 23 December | [Starting again](2026-12-23-starting-again.md) |
